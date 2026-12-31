@@ -1,0 +1,4 @@
+name quant ppp
+papper 2 10
+ 1804482048 32760
+newspapper 2 30

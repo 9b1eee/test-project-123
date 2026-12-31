@@ -1,0 +1,6 @@
+id name year course
+2001 abhi 2 bscs
+2002 achu 2 bscs
+
+
+1001 abhinav 2 ba
