@@ -1,0 +1,130 @@
+package packagges;
+
+class v8engine implement engine2{
+	System.out.println("using V8engine");
+	void start()
+	{
+		System.out.println("V8engine started");
+	}
+	void stop()
+	{
+		System.out.println("V8engine stoped");
+	}
+}
+class v12engine implement engine2{
+	System.out.println("using V2engine");
+	void start()
+	{
+		System.out.println("V2engine started");
+	}
+	void stop()
+	{
+		System.out.println("V12engine stoped");
+	}
+}
+
+class battery implement engine2{
+	System.out.println("using battery");
+	void start()
+	{
+		System.out.println("car started");
+	}
+	void stop()
+	{
+		System.out.println("car stoped");
+	}
+}
+class mrf implement wheel{
+	System.out.println("using mrf wheel");
+	void turn_right(){
+		System.out.println("wheel turning towards right");
+	}
+	void turn_left(){
+		System.out.println("wheel turning towards left");
+	}
+	
+}
+class jrs implement wheel{
+	System.out.println("using jrs wheel");
+	void turn_right(){
+		System.out.println("wheel turning towards right");
+	}
+	void turn_left(){
+		System.out.println("wheel turning towards left");
+	}
+	
+}
+
+class automatic implement trunk{
+	void open(){
+		System.out.println("after pressing the button trunk opens");
+	}
+	void lock(){
+		System.out.println("after pressing the button trunk gets locked");
+	}
+}
+
+class slide_sunroof implement sunroof{
+	void open()
+	{
+		System.out.println("sunroof slide's outwards");
+	}
+	void close()
+	{
+		System.out.println("sunroof slide's inwards");
+	}
+}
+
+class open_roof implement sunroof{
+	void open()
+	{
+		System.out.println("roof is opened outwards");
+	}
+	void close()
+	{
+		System.out.println("roof is opened inwards");
+	}
+}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	

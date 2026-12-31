@@ -1,0 +1,13 @@
+
+import classes.science;
+import classes.math;
+import classes.advancedmath;
+
+public class gc extend child imnplement advancedmath{
+	void move(){
+		super.move()
+	}
+	void add(){}
+	void sub() {}
+	void astronomy(){}
+}

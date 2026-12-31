@@ -1,0 +1,9 @@
+package bank;
+
+public interface Depositable{
+	void deposit(double amount);
+}
+
+public interface Withdrawable{
+	void withdraw(double amount);
+}

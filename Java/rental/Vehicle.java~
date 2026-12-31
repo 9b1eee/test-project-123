@@ -1,0 +1,16 @@
+abstract class vehicle{
+	int Vehiclenumber;
+	String Brand;
+	
+	void displayVehicle()
+	{
+		
+	}
+	abstract calculateRent(int days){}
+	
+}
+	
+	
+	
+	
+	

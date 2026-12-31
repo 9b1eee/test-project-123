@@ -1,0 +1,9 @@
+package car2;
+
+public interface features{
+	void seates();
+	void model();
+	void milage();
+	void type();
+	void fuel_type();
+}

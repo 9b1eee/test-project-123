@@ -1,0 +1,6 @@
+
+package bank;
+
+public interface Withdraw{
+	void wd(double amount);
+}

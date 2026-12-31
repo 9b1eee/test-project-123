@@ -1,0 +1,23 @@
+import packages.wheel;
+import packages.sunroof;
+import packages.engine2;
+import packages.steering;
+import packages.trunk;
+
+import packages.classes;
+
+class electric implement wheel,enine,streering,trunk{
+	battery engine = new battery();
+        engine.start();
+        
+        mrf tyre=new mrf();
+        tyre.turn_right();
+        tyre.turn_left();
+        
+        slide_sunroof roof=new roof();
+        roof.open();
+        
+        engine.stop();
+        roof.close();
+ }
+ 

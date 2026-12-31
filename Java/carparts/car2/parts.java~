@@ -1,0 +1,7 @@
+package car2;
+
+public interface parts {
+	void engine(String engine);
+	void airbag(int airbag)
+	void power(int pwr);
+}
